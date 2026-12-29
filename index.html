@@ -569,7 +569,8 @@ requestAnimationFrame(frame);
 document.getElementById("msg").onsubmit=e=>{
 e.preventDefault();
 const f=e.target.elements;
-location.href="mailto:johnderickesponga1@gmail.com?subject="+encodeURIComponent("Portfolio message from "+f.n.value)+"&body="+encodeURIComponent(f.m.value+"\n\nReply to: "+f.e.value);
+const params=new URLSearchParams({view:"cm",fs:"1",to:"johnderickesponga1@gmail.com",su:"Portfolio message from "+f.n.value,body:f.m.value+"\n\nReply to: "+f.e.value});
+location.href="https://mail.google.com/mail/?"+params;
 };
 </script>
 </body>
